@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: flight-route-layover-finder
+    runtime: docker
+    plan: free
+    healthCheckPath: /
