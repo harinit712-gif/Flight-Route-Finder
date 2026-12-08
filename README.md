@@ -120,7 +120,6 @@ git remote add origin https://github.com/YOUR-USERNAME/flight-route-layover-find
 git push -u origin main
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username. Do not upload compiled output folders or personal access tokens.
 
 ## Project structure
 ```text
@@ -135,3 +134,7 @@ flight-route-layover-finder/
 
 ## License
 MIT — see `LICENSE`.
+
+
+AUTHOR:
+T Harini   CCE  Rajalakshmi Institute of Technology
